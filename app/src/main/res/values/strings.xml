@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Orb</string>
+    <string name="app_name_short">Orb</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_welcome_title">Welcome to Orb</string>
+    <string name="onboarding_welcome_desc">Your private AI assistant that runs on your device.</string>
+    <string name="onboarding_mic_title">Microphone</string>
+    <string name="onboarding_mic_desc">Orb needs the microphone to hear your voice.</string>
+    <string name="onboarding_overlay_title">Display over other apps</string>
+    <string name="onboarding_overlay_desc">Allows the floating orb to stay on top of other apps.</string>
+    <string name="onboarding_accessibility_title">Accessibility service</string>
+    <string name="onboarding_accessibility_desc">Lets Orb read the screen and perform actions you approve.</string>
+    <string name="onboarding_keys_title">API keys</string>
+    <string name="onboarding_keys_desc">Add your own model keys, or use a local model.</string>
+    <string name="onboarding_voice_title">Voice lock</string>
+    <string name="onboarding_voice_desc">Optionally enroll your voice so Orb only responds to you.</string>
+    <string name="onboarding_done_title">You\'re ready</string>
+    <string name="onboarding_done_desc">Tap the floating orb to start.</string>
+
+    <!-- Settings tabs -->
+    <string name="settings_features">Features</string>
+    <string name="settings_apps">App Access</string>
+    <string name="settings_api_keys">API Keys</string>
+    <string name="settings_sanitizer">Sanitizer</string>
+    <string name="settings_voice">Voice Lock</string>
+    <string name="settings_memory">Memory</string>
+    <string name="settings_skills">Skills</string>
+    <string name="settings_audit">Audit Log</string>
+    <string name="settings_about">About</string>
+
+    <!-- Ball states -->
+    <string name="ball_idle">Orb</string>
+    <string name="ball_listening">Listening…</string>
+    <string name="ball_thinking">Thinking…</string>
+    <string name="ball_speaking">Speaking…</string>
+
+    <!-- Actions -->
+    <string name="action_continue">Continue</string>
+    <string name="action_grant">Grant</string>
+    <string name="action_enable">Enable</string>
+    <string name="action_configure">Configure</string>
+    <string name="action_start">Get Started</string>
+    <string name="action_close">Close</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_add">Add</string>
+    <string name="action_remove">Remove</string>
+    <string name="action_test">Test</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_service_description">Orb uses accessibility to read screen content and perform actions you allow through feature gates.</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_orb">Orb</string>
+    <string name="notification_orb_running">Orb is running</string>
+
+    <!-- About -->
+    <string name="about_version">Version</string>
+    <string name="about_privacy">Privacy first — memory stays on device by default</string>
+    <string name="about_open_source">Open source</string>
+</resources>

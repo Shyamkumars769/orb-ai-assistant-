@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="orb_primary_start">#6366F1</color>
+    <color name="orb_primary_mid">#8B5CF6</color>
+    <color name="orb_primary_end">#EC4899</color>
+
+    <color name="orb_surface">#1E1E2E</color>
+    <color name="orb_surface_variant">#2A2A3E</color>
+    <color name="orb_surface_elevated">#313144</color>
+
+    <color name="orb_on_primary">#FFFFFF</color>
+    <color name="orb_on_surface">#F8F8F8</color>
+    <color name="orb_on_surface_variant">#B8B8CC</color>
+    <color name="orb_on_background">#F8F8F8</color>
+
+    <color name="orb_accent_green">#4ADE80</color>
+    <color name="orb_accent_yellow">#FDE047</color>
+    <color name="orb_accent_orange">#FB923C</color>
+    <color name="orb_accent_red">#F87171</color>
+    <color name="orb_accent_blue">#60A5FA</color>
+
+    <color name="risk_low">#4ADE80</color>
+    <color name="risk_medium">#FDE047</color>
+    <color name="risk_high">#FB923C</color>
+    <color name="risk_critical">#F87171</color>
+
+    <color name="status_idle">#6366F1</color>
+    <color name="status_listening">#EC4899</color>
+    <color name="status_thinking">#8B5CF6</color>
+    <color name="status_speaking">#6366F1</color>
+
+    <color name="background_dark">#0F0F1A</color>
+    <color name="background_card">#1A1A2E</color>
+    <color name="divider">#3A3A4F</color>
+    <color name="overlay_scrim">#80000000</color>
+</resources>
