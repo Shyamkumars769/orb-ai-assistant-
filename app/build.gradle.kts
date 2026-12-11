@@ -16,7 +16,9 @@ val orbVersionCode: Int = orbVersionName.removePrefix("v").split('.').map { it.t
 // Signing: CI and releases MUST use one fixed keystore, otherwise Android rejects updates.
 // Supply it through environment variables.
 val orbKeystorePath: String? = System.getenv("ORB_KEYSTORE_PATH")
-
+kapt {
+    correctErrorTypes = true
+}
 android {
     namespace = "com.orb.assistant"
     compileSdk = 35
