@@ -58,7 +58,7 @@ class BallOverlayService : LifecycleService(), SavedStateRegistryOwner, ViewMode
 
     private var windowManager: WindowManager? = null
     private var overlayView: ComposeView? = null
-    private var layoutParams: WindowManager.LayoutParams? = null
+    private var overlayParams: WindowManager.LayoutParams? = null
 
     private var orbState by mutableStateOf(OrbState.IDLE)
 
@@ -115,7 +115,7 @@ class BallOverlayService : LifecycleService(), SavedStateRegistryOwner, ViewMode
             gravity = Gravity.BOTTOM or Gravity.CENTER_HORIZONTAL
             y = 120
         }
-        layoutParams = params
+        overlayParams = params
 
         val view = ComposeView(this).apply {
             setViewTreeLifecycleOwner(this@BallOverlayService)
@@ -127,7 +127,7 @@ class BallOverlayService : LifecycleService(), SavedStateRegistryOwner, ViewMode
                         state = orbState,
                         onTap = { onOrbTapped() },
                         onDrag = { dx, dy ->
-                            layoutParams?.let { lp ->
+                            overlayParams?.let { lp ->
                                 lp.x += dx.toInt()
                                 lp.y -= dy.toInt()
                                 windowManager?.updateViewLayout(this@apply, lp)
