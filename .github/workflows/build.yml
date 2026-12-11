@@ -24,7 +24,13 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - uses: android-actions/setup-android@v3
+      # The runner image already ships the Android SDK; the setup-android action is not needed
+      # (and its v3 crashes on "package 'tools'"). Just accept licenses and make sure API 34 is present.
+      - name: Prepare Android SDK
+        run: |
+          SDKM="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          yes | "$SDKM" --licenses > /dev/null || true
+          "$SDKM" "platforms;android-34" "build-tools;34.0.0"
 
       # Installs Gradle itself, so the repo does not need a gradle-wrapper.jar.
       - uses: gradle/actions/setup-gradle@v4
@@ -73,7 +79,13 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - uses: android-actions/setup-android@v3
+      # The runner image already ships the Android SDK; the setup-android action is not needed
+      # (and its v3 crashes on "package 'tools'"). Just accept licenses and make sure API 34 is present.
+      - name: Prepare Android SDK
+        run: |
+          SDKM="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          yes | "$SDKM" --licenses > /dev/null || true
+          "$SDKM" "platforms;android-34" "build-tools;34.0.0"
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 8.10.2
