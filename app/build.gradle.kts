@@ -7,15 +7,14 @@ plugins {
 }
 
 // Version name lives in gradle.properties; the version code is derived from it with the same
-// formula the self-updater uses (major*1_000_000 + minor*1_000 + patch), so "is a newer release
-// available?" compares like with like.
+// formula the self-updater uses (major*1_000_000 + minor*1_000 + patch).
 val orbVersionName: String = providers.gradleProperty("orb.version.name").get()
 val orbVersionCode: Int = orbVersionName.removePrefix("v").split('.').map { it.toInt() }.let {
     it.getOrElse(0) { 0 } * 1_000_000 + it.getOrElse(1) { 0 } * 1_000 + it.getOrElse(2) { 0 }
 }
 
-// Signing: CI and releases MUST use one fixed keystore, otherwise Android rejects updates
-// ("package conflicts with an existing package"). Supply it through environment variables.
+// Signing: CI and releases MUST use one fixed keystore, otherwise Android rejects updates.
+// Supply it through environment variables.
 val orbKeystorePath: String? = System.getenv("ORB_KEYSTORE_PATH")
 
 android {
@@ -92,7 +91,6 @@ dependencies {
     implementation(libs.androidx.lifecycle.runtime.ktx)
     implementation(libs.androidx.lifecycle.viewmodel.compose)
     implementation(libs.androidx.activity.compose)
-    implementation(libs.androidx.window)
     implementation(libs.androidx.navigation.compose)
     implementation(libs.androidx.datastore.preferences)
     implementation(libs.androidx.biometric)
