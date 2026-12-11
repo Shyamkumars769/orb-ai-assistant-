@@ -30,7 +30,7 @@ jobs:
         run: |
           SDKM="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
           yes | "$SDKM" --licenses > /dev/null || true
-          "$SDKM" "platforms;android-34" "build-tools;35.0.0"
+          "$SDKM" "platforms;android-35" "build-tools;35.0.0"
 
       # Installs Gradle itself, so the repo does not need a gradle-wrapper.jar.
       - uses: gradle/actions/setup-gradle@v4
@@ -85,7 +85,7 @@ jobs:
         run: |
           SDKM="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
           yes | "$SDKM" --licenses > /dev/null || true
-          "$SDKM" "platforms;android-34" "build-tools;34.0.0"
+          "$SDKM" "platforms;android-35" "build-tools;35.0.0"
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 8.10.2
