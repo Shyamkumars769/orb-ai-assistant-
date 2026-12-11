@@ -19,7 +19,7 @@ val orbKeystorePath: String? = System.getenv("ORB_KEYSTORE_PATH")
 
 android {
     namespace = "com.orb.assistant"
-    compileSdk = 34
+    compileSdk = 35
 
     defaultConfig {
         applicationId = "com.orb.assistant"
